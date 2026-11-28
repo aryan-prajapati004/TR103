@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="TR-103 training portfolio: daily diary, INS/GPS sensor fusion project, report, presentation, and certificate." />
+    <title>TR-103 | Aryan Prajapati</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#daily-diary">Skip to content</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#home" aria-label="TR-103 home">
+          <img src="Assets/gndeclogo.png" alt="" width="36" height="36" />
+          <span><strong>TR-103</strong><small>Training portfolio</small></span>
+        </a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="sr-only">Toggle navigation</span>
+          <span></span><span></span>
+        </button>
+        <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+          <a href="#daily-diary">Daily Diary</a>
+          <a href="#project">Project</a>
+          <a href="#report">Report</a>
+          <a href="#presentation">Presentation</a>
+          <a href="#certificate">Certificate</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Landing: daily diary -->
+      <section id="home" class="landing">
+        <div class="wrap">
+          <div class="landing-head">
+            <div>
+              <p class="eyebrow">Training record · 2026</p>
+              <h1>Daily Diary</h1>
+              <p class="lede">Twenty-three short entries documenting the training, day by day. Choose a day to read its PDF right here.</p>
+            </div>
+            <dl class="meta">
+              <div><dt>Student</dt><dd>Aryan Prajapati</dd></div>
+              <div><dt>URN</dt><dd>2302483</dd></div>
+              <div><dt>Institution</dt><dd>GNDEC, Ludhiana</dd></div>
+              <div><dt>Department</dt><dd>Computer Science &amp; Engineering</dd></div>
+            </dl>
+          </div>
+
+          <div id="daily-diary" class="diary" tabindex="-1">
+            <div class="diary-bar">
+              <p><span id="diary-count">23</span> entries · 22 Jun – 23 Jul 2026</p>
+              <a class="text-link" href="#project">Skip to project ↓</a>
+            </div>
+            <ol class="day-grid" id="day-grid" aria-label="Daily diary entries"></ol>
+            <noscript><p class="note">Enable JavaScript to browse the diary entries.</p></noscript>
+          </div>
+        </div>
+      </section>
+
+      <!-- Project -->
+      <section id="project" class="section">
+        <div class="wrap">
+          <header class="section-head">
+            <p class="eyebrow">Project</p>
+            <h2>INS/GPS sensor fusion</h2>
+            <p class="lede">A trajectory-fusion dashboard built during training with CSIR. Compare models, trajectories and error analysis.</p>
+          </header>
+
+          <div class="project-card">
+            <div class="project-media" id="project-media">
+              <img src="Assets/website_preview.png" alt="Preview of the INS/GPS trajectory fusion dashboard" loading="lazy" />
+            </div>
+            <div class="project-side">
+              <img class="partner" src="Assets/csir-logo.png" alt="CSIR logo" loading="lazy" />
+              <p>The dashboard is hosted on a free server, so the first load can take a short while to wake up.</p>
+              <div class="actions">
+                <a class="button button-primary" href="https://ins-gps-fusion-dashboard.onrender.com/" target="_blank" rel="noopener">Open live dashboard <span aria-hidden="true">↗</span></a>
+                <button class="button button-quiet" type="button" id="load-preview">Preview inline</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Report -->
+      <section id="report" class="section section-alt">
+        <div class="wrap">
+          <header class="section-head">
+            <p class="eyebrow">Project report</p>
+            <h2>Complete technical documentation</h2>
+          </header>
+          <div class="doc-frame">
+            <div class="doc-toolbar">
+              <span>final_tr103_report.pdf</span>
+              <a class="button button-quiet" href="Assets/final_tr103_report.pdf" target="_blank" rel="noopener">Open full report <span aria-hidden="true">↗</span></a>
+            </div>
+            <object class="pdf-viewer" data="Assets/final_tr103_report.pdf#view=FitH" type="application/pdf">
+              <p class="note">Your browser can't display this PDF inline. <a href="Assets/final_tr103_report.pdf" target="_blank" rel="noopener">Open the project report.</a></p>
+            </object>
+          </div>
+        </div>
+      </section>
+
+      <!-- Presentation -->
+      <section id="presentation" class="section">
+        <div class="wrap">
+          <header class="section-head">
+            <p class="eyebrow">Presentation</p>
+            <h2>Findings, made visual</h2>
+          </header>
+          <article class="file-card">
+            <div>
+              <h3>Final project presentation</h3>
+              <p>Problem, methodology, results and deployment, as a PowerPoint deck.</p>
+            </div>
+            <a class="button button-primary" href="Assets/INS_GPS_Fusion.pptx" download>Download .pptx <span aria-hidden="true">↓</span></a>
+          </article>
+        </div>
+      </section>
+
+      <!-- Certificate -->
+      <section id="certificate" class="section section-alt">
+        <div class="wrap">
+          <header class="section-head">
+            <p class="eyebrow">Certificate</p>
+            <h2>Training completion</h2>
+          </header>
+          <figure class="certificate">
+            <img src="Assets/certificate.png" alt="Training completion certificate for Aryan Prajapati" loading="lazy" />
+            <figcaption><a class="text-link" href="Assets/Certificate.pdf" target="_blank" rel="noopener">Open PDF certificate ↗</a></figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
+
+    <dialog id="diary-preview" class="diary-preview" aria-labelledby="diary-preview-title">
+      <div class="preview-panel">
+        <div class="preview-toolbar">
+          <p id="diary-preview-title">Day 1</p>
+          <div class="preview-actions">
+            <button type="button" class="icon-btn" id="preview-prev" aria-label="Previous day">←</button>
+            <button type="button" class="icon-btn" id="preview-next" aria-label="Next day">→</button>
+            <a id="diary-preview-link" class="text-link" href="#" target="_blank" rel="noopener">Open PDF ↗</a>
+            <button class="icon-btn preview-close" type="button" aria-label="Close preview">×</button>
+          </div>
+        </div>
+        <iframe id="diary-preview-frame" title="Daily diary PDF preview"></iframe>
+      </div>
+    </dialog>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>TR-103 · Aryan Prajapati · GNDEC, Ludhiana</p>
+        <a href="#home">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
