@@ -112,7 +112,7 @@ const pdfFor = (index) => `daily-diary/day-${pad(diaryEntries[index][0])}-${file
   previewBtn?.addEventListener("click", () => {
     const f = document.createElement("iframe");
     f.src = "https://ins-gps-fusion-dashboard.onrender.com/";
-    f.title = "Live INS/GPS Sensor Fusion dashboard";
+    f.title = "Live IMU/GPS Sensor Fusion dashboard";
     media.replaceChildren(f);
     previewBtn.remove();
   });
